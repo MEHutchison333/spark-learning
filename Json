@@ -1,0 +1,8 @@
+{
+  "hosting": {
+    "apphosting": {
+      "backend": "studio"
+    }
+  }
+}
+ls

@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Radial glow background -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M0,0h200v200h-200z"/>
+
+    <!-- soft white glow -->
+    <path
+        android:fillColor="#80FFFFFF"
+        android:pathData="M100,100m-90,0a90,90 0 1,1 180,0a90,90 0 1,1 -180,0"
+        android:strokeWidth="0"
+        android:strokeColor="@android:color/transparent"/>
+
+    <!-- teal aura -->
+    <path
+        android:fillColor="#4000CED1"
+        android:pathData="M100,100m-70,0a70,70 0 1,1 140,0a70,70 0 1,1 -140,0"
+        android:strokeWidth="0"
+        android:strokeColor="@android:color/transparent"/>
+
+    <!-- Your logo foreground -->
+    <group>
+        <!-- placeholder logo shape -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M60,100h80v20h-80z"/>
+    </group>
+</vector>

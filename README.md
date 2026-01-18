@@ -1,33 +1,36 @@
-# spark-learning
-# Spark Learning
-
-Spark Learning is an educational platform designed to empower teachers and students with adaptive, emotionally intelligent tools.  
-It integrates curriculum pacing, magical UI touches, and transparent workflows to make learning engaging and sustainable.
-
-## Features
-- Standards-aligned curriculum support
-- Educator-friendly dashboards
-- Whimsical, playful UI animations
-- Privacy-first design
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/MEHutchison333/spark-learning.git
-npm install
-npm start
 
----
+First, run the development server:
 
-### 🔹 Next Steps
-1. Open your repo on GitHub.  
-2. Click **README.md** → **Edit** (pencil icon).  
-3. Delete the Git command text.  
-4. Paste in the new README content.  
-5. Scroll down and click **Commit changes**.  
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-Now your repo will look polished and professional instead of showing setup instructions.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
----
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-👉 Do you want me to draft a **Spark Learning README** that highlights your specific vision — like educator empowerment, magical UI touches, and adaptive intelligence — so you can just paste it in and have it feel on‑brand?
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

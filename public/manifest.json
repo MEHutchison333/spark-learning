@@ -1,0 +1,22 @@
+{
+  "name": "Spark Learning",
+  "short_name": "Spark",
+  "description": "Guided by sparks of insight",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#4B0082",
+  "theme_color": "#FFD700",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/Lightbulb.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/Lightbulb.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
